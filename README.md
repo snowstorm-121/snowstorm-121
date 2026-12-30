@@ -5,7 +5,6 @@
 </picture>
 </p>
 
-I run local AI experiments on a 16 GB Mac, from tracing citations to fine-tuning Qwen3.
 
 [Field notes](https://snowstorm-121.github.io/) &nbsp;·&nbsp; [All repositories](https://github.com/snowstorm-121?tab=repositories)
 
