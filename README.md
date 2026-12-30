@@ -1,22 +1,22 @@
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-  <img width="100%" alt="snowstorm — small experiments, steady progress" src="./assets/header-light.svg" />
+  <img width="100%" src="./assets/header-light.svg" alt="snowstorm · AI &amp; Automation at HUST — a pixel art coding desk overlooking the city" />
 </picture>
+</p>
 
-**AI & Automation · HUST**<br>
-Exploring RAG, agents, and efficient fine-tuning through local, reproducible experiments.
+I run local AI experiments on a 16 GB Mac, from tracing citations to fine-tuning Qwen3.
 
-[Notes & writing](https://snowstorm-121.github.io/) · [All repositories](https://github.com/snowstorm-121?tab=repositories)
+[Field notes](https://snowstorm-121.github.io/) &nbsp;·&nbsp; [All repositories](https://github.com/snowstorm-121?tab=repositories)
 
 ### `~/projects`
 
-| Project | Focus |
+| Project | What you can try |
 | :--- | :--- |
-| **[ScholarLens · 研知](https://github.com/snowstorm-121/ScholarLens)** | Local paper Q&A with evidence and citations, built on Kotaemon. |
-| **[RetailFlow](https://github.com/snowstorm-121/RetailFlow)** | A retail agent prototype with user-confirmed actions and persistent sessions. |
-| **[ToolTune](https://github.com/snowstorm-121/ToolTune)** | Qwen3 tool-calling experiments with MLX and LoRA on Apple Silicon. |
-| **[PyTorch Learning](https://github.com/snowstorm-121/pytorch_learning)** | Hands-on studies from autograd to Transformers and BERT fine-tuning. |
+| **[ScholarLens · 研知](https://github.com/snowstorm-121/ScholarLens)** | Ask about a paper and jump to the passage behind an answer. |
+| **[RetailFlow](https://github.com/snowstorm-121/RetailFlow)** | Preview and approve order changes in a simulated store. |
+| **[ToolTune](https://github.com/snowstorm-121/ToolTune)** | Compare Qwen3’s tool calls before and after LoRA fine-tuning. |
+| **[PyTorch Learning](https://github.com/snowstorm-121/pytorch_learning)** | Work through autograd, Transformers, and BERT fine-tuning. |
 
 ### `~/contributions`
 
