@@ -10,12 +10,25 @@
 
 ### `~/projects`
 
-| Project | What you can try |
-| :--- | :--- |
-| **[ScholarLens · 研知](https://github.com/snowstorm-121/ScholarLens)** | Ask about a paper and jump to the passage behind an answer. |
-| **[RetailFlow](https://github.com/snowstorm-121/RetailFlow)** | Preview and approve order changes in a simulated store. |
-| **[ToolTune](https://github.com/snowstorm-121/ToolTune)** | Compare Qwen3’s tool calls before and after LoRA fine-tuning. |
-| **[PyTorch Learning](https://github.com/snowstorm-121/pytorch_learning)** | Work through autograd, Transformers, and BERT fine-tuning. |
+<p>
+  <a href="https://github.com/snowstorm-121/ScholarLens"><img align="left" width="80" src="./assets/scholarlens.svg" alt="" /><strong>ScholarLens · 研知</strong></a><br>
+  Check answers against the original paper.
+</p>
+
+<p>
+  <a href="https://github.com/snowstorm-121/RetailFlow"><img align="left" width="80" src="./assets/retailflow.svg" alt="" /><strong>RetailFlow</strong></a><br>
+  Preview order edits in a simulated store.
+</p>
+
+<p>
+  <a href="https://github.com/snowstorm-121/ToolTune"><img align="left" width="80" src="./assets/tooltune.svg" alt="" /><strong>ToolTune</strong></a><br>
+  Compare Qwen3 tool calls with and without LoRA.
+</p>
+
+<p>
+  <a href="https://github.com/snowstorm-121/pytorch_learning"><img align="left" width="80" src="./assets/pytorch.svg" alt="" /><strong>PyTorch Learning</strong></a><br>
+  Explore autograd and fine-tune BERT.
+</p>
 
 ### `~/contributions`
 

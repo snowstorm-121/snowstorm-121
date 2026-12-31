@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="108" viewBox="0 0 48 27" role="img" aria-label="A signal display and tuning controls">
+<style>.bg{fill:#f9efe0}.shadow{fill:#ebcbaa}.spark{fill:#d9784c}.dot{fill:#d2a18d}@media(prefers-color-scheme:dark){.bg{fill:#1d2035}.shadow{fill:#110f23}.spark{fill:#ffcd8a}.dot{fill:#8470a9}}</style>
+<g shape-rendering="crispEdges">
+<path class="bg" d="M2 0h44v1h1v1h1v23h-1v1h-1v1H2v-1H1v-1H0V2h1V1h1z"/>
+<path class="shadow" d="M9 22h30v1h-3v1H12v-1H9z"/>
+<path fill="#34283f" d="M10 6h28v16h-28z"/>
+<path fill="#34283f" d="M12 4h24v19h-24z"/>
+<path fill="#8873ac" d="M11 6h26v15h-26z"/>
+<path fill="#b6a5da" d="M12 5h24v15h-24z"/>
+<path fill="#34283f" d="M13 6h22v7h-22z"/>
+<path fill="#1a283c" d="M14 7h20v5h-20z"/>
+<path fill="#8fdbcc" d="M19 7h1v1h-1zM18 8h1v1h-1zM20 8h1v1h-1zM28 8h1v1h-1zM15 9h3v1h-3zM21 9h1v1h-1zM27 9h1v1h-1zM29 9h1v1h-1zM31 9h2v1h-2zM22 10h1v1h-1zM26 10h1v1h-1zM30 10h1v1h-1zM23 11h3v1h-3z"/>
+<path fill="#674b6a" d="M15 14h1v6h-1z"/>
+<path fill="#34283f" d="M14 15h3v3h-3z"/>
+<path fill="#eb815d" d="M14 15h3v1h-3z"/>
+<path fill="#674b6a" d="M20 14h1v6h-1z"/>
+<path fill="#34283f" d="M19 17h3v3h-3z"/>
+<path fill="#8fdbcc" d="M19 17h3v1h-3z"/>
+<path fill="#674b6a" d="M25 14h1v6h-1z"/>
+<path fill="#34283f" d="M24 14h3v3h-3z"/>
+<path fill="#ffdc82" d="M24 14h3v1h-3z"/>
+<path fill="#674b6a" d="M29 15h5v4h-5z"/>
+<path fill="#34283f" d="M30 14h3v6h-3z"/>
+<path fill="#34283f" d="M29 15h5v3h-5z"/>
+<path fill="#ffad63" d="M30 15h3v3h-3z"/>
+<path fill="#eb815d" d="M30 17h3v1h-3z"/>
+<path fill="#fff4d9" d="M32 15h1v1h-1z"/>
+<path fill="#674b6a" d="M12 20h24v1h-24z"/>
+<path fill="#34283f" d="M13 22h3v1h-3z"/>
+<path fill="#34283f" d="M32 22h3v1h-3z"/>
+<path fill="#34283f" d="M9 8h2v11h-2z"/>
+<path fill="#674b6a" d="M9 10h2v7h-2z"/>
+<path fill="#34283f" d="M37 8h2v11h-2z"/>
+<path fill="#674b6a" d="M37 10h2v7h-2z"/>
+<path class="spark" d="M6 4h1v2h1v1h-1v1h-1v-1h-1v-1h1z"/>
+<path class="spark" d="M41 10h1v2h1v1h-1v1h-1v-1h-1v-1h1z"/>
+<path class="dot" d="M5 18h1v1H5zM38 3h1v1h-1zM8 9h1v1H8zM43 20h1v1h-1z"/></g></svg>
